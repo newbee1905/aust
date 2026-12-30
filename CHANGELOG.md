@@ -1,10 +1,16 @@
 # Changelog
 
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
+[Semantic Versioning](https://semver.org/).
+
 ## [Unreleased]
 
-### 0.1.0 — Initial release
+## [0.1.0] - 2026-12-30
 
-#### Added
+Initial release.
+
+### Added
 
 - `AUSTLayer` and `aust.kan` for building group-shared KANs in JAX and Flax NNX.
   Choose no translation, a first-order approximation, an exact translation, or
@@ -18,9 +24,13 @@
   terms in place for ablation studies.
 - Optional fused CUDA kernels for PAU version A, Fourier, Hermite and Taylor,
   with forward and backward passes. JAX/XLA remains the default on CPU and GPU.
-- A [training example](examples/train.py) and [GPU benchmarks](benchmarks/README.md).
+- A [training example](https://github.com/newbee1905/aust/blob/v0.1.0/examples/train.py) and
+  [GPU benchmarks](https://github.com/newbee1905/aust/blob/v0.1.0/benchmarks/README.md).
 
-#### Compatibility
+### Compatibility
 
 - Requires Python 3.12 or newer. Tested on Python 3.12–3.14.
 - Pins JAX to `0.11.2` because Flax NNX `0.12.12` fails to import with JAX `0.12.2`.
+
+[Unreleased]: https://github.com/newbee1905/aust/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/newbee1905/aust/releases/tag/v0.1.0
