@@ -1,0 +1,38 @@
+name: Package tests
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  wheel:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: astral-sh/setup-uv@v7
+      - name: Check locked development environment
+        if: matrix.python == '3.14'
+        run: |
+          uv lock --check
+          uv run --locked ruff check .
+          uv run --locked ruff format --check .
+      - name: Build wheel from source distribution
+        run: uv build
+      - name: Test installed wheel with fresh dependencies
+        run: |
+          python -m venv "$RUNNER_TEMP/aust-test"
+          source "$RUNNER_TEMP/aust-test/bin/activate"
+          python -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          python -I -c 'import aust; print(aust.__file__)'
+          python -m pip install pytest optax
+          python -m pip check
+          python -I -m pytest -q "$GITHUB_WORKSPACE/tests"
+          python -I "$GITHUB_WORKSPACE/examples/train.py"

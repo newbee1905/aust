@@ -1,0 +1,138 @@
+
+feedforward, float32: 2304 rows, widths [128, 512, 128], NVIDIA GeForce RTX 5090
+method                   backend  train ms  forward ms  scratch MB    params
+MLP                      xla         0.554       0.239       47.25    131712
+GR-KAN, PAU              cuda        0.644       0.403       48.38    131232
+GR-KAN, PAU              xla         0.763       0.201       48.91    131232
+PAUST                    cuda        0.716       0.481       68.01    131872
+PAUST                    xla         1.153       0.382       69.78    131872
+exact PAUST              xla         6.360       0.640     1162.39    131872
+GF-KAN                   cuda        1.043       0.228       48.38    131248
+GF-KAN                   xla         0.595       0.334       71.39    131248
+Fourier, linear shift    cuda        0.701       0.264       68.01    131888
+Fourier, linear shift    xla         0.840       0.249      117.51    131888
+FAUST                    cuda        0.872       0.300      117.14    131888
+FAUST                    xla         1.291       0.377      163.53    131888
+GR-KAN, Chebyshev        xla         0.616       0.252       48.88    131168
+PAUST, Chebyshev         xla         0.839       0.426       69.76    131808
+GR-KAN, Hermite          cuda        0.554       0.190       48.38    131168
+GR-KAN, Hermite          xla         0.416       0.176       75.38    131168
+HAUST                    cuda        0.652       0.473       68.01    131808
+HAUST                    xla         0.682       0.218      117.51    131808
+exact Hermite            cuda        0.733       0.292       82.27    131808
+exact Hermite            xla         1.370       0.420      159.54    131808
+
+kd_feedforward, float32: 65536 rows, widths [128, 512, 128], NVIDIA GeForce RTX 5090
+method                   backend  train ms  forward ms  scratch MB    params
+MLP                      xla         1.649       0.637      384.50    131712
+GR-KAN, PAU              cuda        2.222       0.749      416.00    131232
+GR-KAN, PAU              xla         2.770       0.716      418.04    131232
+PAUST                    cuda        4.123       1.395      704.01    131872
+PAUST                    xla         6.179       1.257      961.05    131872
+exact PAUST              xla       204.310      13.150    16672.03    131872
+GF-KAN                   cuda        1.819       0.621      416.00    131248
+GF-KAN                   xla         4.260       0.705     1056.03    131248
+Fourier, linear shift    cuda        3.558       1.262      704.01    131888
+Fourier, linear shift    xla         7.904       2.533     2181.02    131888
+FAUST                    cuda        9.830       3.527     2018.76    131888
+FAUST                    xla        17.657       6.046     3973.56    131888
+GR-KAN, Chebyshev        xla         2.830       0.733      400.01    131168
+PAUST, Chebyshev         xla         4.519       1.051      832.01    131808
+GR-KAN, Hermite          cuda        1.661       0.563      416.00    131168
+GR-KAN, Hermite          xla         2.007       0.563      419.01    131168
+HAUST                    cuda        3.485       1.223      704.01    131808
+HAUST                    xla         4.321       1.127      736.02    131808
+exact Hermite            cuda        7.404       2.790     1217.52    131808
+exact Hermite            xla        22.804       6.601     3617.61    131808
+
+probe, float32: 256 rows, widths [1536, 256, 100], NVIDIA GeForce RTX 5090
+method                   backend  train ms  forward ms  scratch MB    params
+MLP                      xla         0.351       0.154       34.00    419172
+GR-KAN, PAU              cuda        0.701       0.299       34.00    418976
+GR-KAN, PAU              xla         0.610       0.209       34.51    418976
+PAUST                    cuda        0.722       0.269       39.01    419332
+PAUST                    xla         0.715       0.244       39.02    419332
+exact PAUST              xla         2.879       0.383      580.98    419332
+GF-KAN                   cuda        0.615       0.229       34.00    418992
+GF-KAN                   xla         0.571       0.189       34.26    418992
+Fourier, linear shift    cuda        0.689       0.262       39.01    419348
+Fourier, linear shift    xla         0.671       0.226       54.01    419348
+FAUST                    cuda        0.698       0.262       81.76    419348
+FAUST                    xla         1.019       0.262       96.84    419348
+GR-KAN, Chebyshev        xla         0.430       0.175       34.50    418912
+PAUST, Chebyshev         xla         0.549       0.219       43.60    419268
+GR-KAN, Hermite          cuda        0.546       0.208       34.00    418912
+GR-KAN, Hermite          xla         0.406       0.173       34.51    418912
+HAUST                    cuda        0.627       0.244       39.01    419268
+HAUST                    xla         0.532       0.210       39.01    419268
+exact Hermite            cuda        0.626       0.239       59.26    419268
+exact Hermite            xla         0.728       0.236       69.15    419268
+
+feedforward, bfloat16: 2304 rows, widths [128, 512, 128], NVIDIA GeForce RTX 5090
+method                   backend  train ms  forward ms  scratch MB    params
+MLP                      xla         0.321       0.134       48.63    131712
+GR-KAN, PAU              cuda        0.621       0.232       50.25    131232
+GR-KAN, PAU              xla         0.818       0.197       49.41    131232
+PAUST                    cuda        0.721       0.257       70.76    131872
+PAUST                    xla         2.023       0.245       70.77    131872
+exact PAUST              xla         6.070       0.499     1159.02    131872
+GF-KAN                   cuda        0.607       0.223       50.25    131248
+GF-KAN                   xla         0.583       0.191       71.89    131248
+Fourier, linear shift    cuda        0.720       0.272       70.76    131888
+Fourier, linear shift    xla         0.877       0.243      117.51    131888
+FAUST                    cuda        0.832       0.290      118.77    131888
+FAUST                    xla         1.296       0.367      163.78    131888
+GR-KAN, Chebyshev        xla         0.553       0.174       49.38    131168
+PAUST, Chebyshev         xla         1.010       0.212       71.88    131808
+GR-KAN, Hermite          cuda        0.551       0.220       50.25    131168
+GR-KAN, Hermite          xla         0.411       0.168       75.88    131168
+HAUST                    cuda        0.664       0.245       70.76    131808
+HAUST                    xla         0.601       0.207      118.26    131808
+exact Hermite            cuda        0.748       0.287       84.88    131808
+exact Hermite            xla         1.068       0.303      159.53    131808
+
+kd_feedforward, bfloat16: 65536 rows, widths [128, 512, 128], NVIDIA GeForce RTX 5090
+method                   backend  train ms  forward ms  scratch MB    params
+MLP                      xla         1.361       0.531      416.50    131712
+GR-KAN, PAU              cuda        1.776       0.629      448.25    131232
+GR-KAN, PAU              xla         2.730       0.592      418.27    131232
+PAUST                    cuda        3.710       1.266      737.01    131872
+PAUST                    xla         5.433       1.076      961.53    131872
+exact PAUST              xla       203.069      10.113    16704.02    131872
+GF-KAN                   cuda        2.106       0.727      448.25    131248
+GF-KAN                   xla         5.074       0.854     1058.77    131248
+Fourier, linear shift    cuda        4.341       1.477      737.01    131888
+Fourier, linear shift    xla         8.467       2.617     2181.78    131888
+FAUST                    cuda       10.162       3.725     2051.02    131888
+FAUST                    xla        17.992       6.123     3974.05    131888
+GR-KAN, Chebyshev        xla         2.815       0.730      400.51    131168
+PAUST, Chebyshev         xla         4.311       1.040      737.01    131808
+GR-KAN, Hermite          cuda        1.671       0.580      448.25    131168
+GR-KAN, Hermite          xla         1.984       0.552      419.26    131168
+HAUST                    cuda        3.479       1.221      737.01    131808
+HAUST                    xla         4.889       1.084      737.02    131808
+exact Hermite            cuda        7.406       2.836     1249.50    131808
+exact Hermite            xla        22.182       6.549     3617.60    131808
+
+probe, bfloat16: 256 rows, widths [1536, 256, 100], NVIDIA GeForce RTX 5090
+method                   backend  train ms  forward ms  scratch MB    params
+MLP                      xla         0.324       0.143       37.00    419172
+GR-KAN, PAU              cuda        0.598       0.220       38.50    418976
+GR-KAN, PAU              xla         0.613       0.202       37.26    418976
+PAUST                    cuda        0.700       0.262       45.01    419332
+PAUST                    xla         0.814       0.245       43.54    419332
+exact PAUST              xla         2.188       0.316      388.78    419332
+GF-KAN                   cuda        0.588       0.213       38.50    418992
+GF-KAN                   xla         0.706       0.218       37.01    418992
+Fourier, linear shift    cuda        0.793       0.294       45.01    419348
+Fourier, linear shift    xla         0.728       0.251       58.51    419348
+FAUST                    cuda        0.739       0.264       84.77    419348
+FAUST                    xla         1.016       0.259       98.09    419348
+GR-KAN, Chebyshev        xla         0.491       0.180       38.76    418912
+PAUST, Chebyshev         xla         0.603       0.213       49.51    419268
+GR-KAN, Hermite          cuda        0.556       0.203       38.50    418912
+GR-KAN, Hermite          xla         0.407       0.173       46.25    418912
+HAUST                    cuda        0.619       0.230       45.01    419268
+HAUST                    xla         0.515       0.211       60.01    419268
+exact Hermite            cuda        0.612       0.239       64.01    419268
+exact Hermite            xla         0.756       0.237       74.11    419268

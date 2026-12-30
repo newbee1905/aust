@@ -1,0 +1,645 @@
+{
+ "device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+ "results": [
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "MLP",
+   "backend": "xla",
+   "train_step_ms": 0.5609280001408479,
+   "forward_ms": 0.2620155000840896,
+   "scratch_memory_mb": 12.126487731933594,
+   "parameters": 131712
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "GR-KAN, PAU",
+   "backend": "cuda",
+   "train_step_ms": 0.8677034998072486,
+   "forward_ms": 0.4176229999757197,
+   "scratch_memory_mb": 14.627464294433594,
+   "parameters": 131232
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "GR-KAN, PAU",
+   "backend": "xla",
+   "train_step_ms": 1.677039500009414,
+   "forward_ms": 0.3863809999984369,
+   "scratch_memory_mb": 19.152626037597656,
+   "parameters": 131232
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "PAUST",
+   "backend": "cuda",
+   "train_step_ms": 1.1533259998941503,
+   "forward_ms": 0.495085500233472,
+   "scratch_memory_mb": 30.378936767578125,
+   "parameters": 131872
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "PAUST",
+   "backend": "xla",
+   "train_step_ms": 2.2403865000342194,
+   "forward_ms": 0.4864649999944959,
+   "scratch_memory_mb": 56.28544616699219,
+   "parameters": 131872
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "exact PAUST",
+   "backend": "xla",
+   "train_step_ms": 17.55568399994445,
+   "forward_ms": 2.0944450000115467,
+   "scratch_memory_mb": 1737.260856628418,
+   "parameters": 131872
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "GF-KAN",
+   "backend": "cuda",
+   "train_step_ms": 0.7663130002129037,
+   "forward_ms": 0.34849350026888715,
+   "scratch_memory_mb": 14.627464294433594,
+   "parameters": 131248
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "GF-KAN",
+   "backend": "xla",
+   "train_step_ms": 0.9777524999208254,
+   "forward_ms": 0.37075299997013644,
+   "scratch_memory_mb": 66.37844848632812,
+   "parameters": 131248
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "Fourier, linear shift",
+   "backend": "cuda",
+   "train_step_ms": 0.9473910001815966,
+   "forward_ms": 0.4338054998243024,
+   "scratch_memory_mb": 30.378936767578125,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "Fourier, linear shift",
+   "backend": "xla",
+   "train_step_ms": 1.6879310003332648,
+   "forward_ms": 0.5282649999571731,
+   "scratch_memory_mb": 82.13088989257812,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "FAUST",
+   "backend": "cuda",
+   "train_step_ms": 1.965930000096705,
+   "forward_ms": 0.6203634998200869,
+   "scratch_memory_mb": 80.8891830444336,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "FAUST",
+   "backend": "xla",
+   "train_step_ms": 3.1981404999896768,
+   "forward_ms": 0.9914710001339699,
+   "scratch_memory_mb": 166.15188598632812,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "GR-KAN, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 0.862736999806657,
+   "forward_ms": 0.3179805000854685,
+   "scratch_memory_mb": 23.633583068847656,
+   "parameters": 131168
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "PAUST, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 1.5122444999633444,
+   "forward_ms": 0.39866400015853287,
+   "scratch_memory_mb": 66.38288879394531,
+   "parameters": 131808
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "GR-KAN, Hermite",
+   "backend": "xla",
+   "train_step_ms": 0.6991505001678888,
+   "forward_ms": 0.31974950002222613,
+   "scratch_memory_mb": 47.001731872558594,
+   "parameters": 131168
+  },
+  {
+   "size": "feedforward",
+   "dtype": "float32",
+   "method": "exact Hermite",
+   "backend": "xla",
+   "train_step_ms": 2.555242499738597,
+   "forward_ms": 0.7810524998603796,
+   "scratch_memory_mb": 102.0173568725586,
+   "parameters": 131808
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "MLP",
+   "backend": "xla",
+   "train_step_ms": 0.5571050000980904,
+   "forward_ms": 0.245134500119093,
+   "scratch_memory_mb": 2.0019760131835938,
+   "parameters": 419172
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "GR-KAN, PAU",
+   "backend": "cuda",
+   "train_step_ms": 0.7859854999878735,
+   "forward_ms": 0.36781050016543304,
+   "scratch_memory_mb": 2.0027084350585938,
+   "parameters": 418976
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "GR-KAN, PAU",
+   "backend": "xla",
+   "train_step_ms": 0.7910545000413549,
+   "forward_ms": 0.3602565002438496,
+   "scratch_memory_mb": 2.271026611328125,
+   "parameters": 418976
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "PAUST",
+   "backend": "cuda",
+   "train_step_ms": 0.9166964998712501,
+   "forward_ms": 0.44105450001552526,
+   "scratch_memory_mb": 4.003929138183594,
+   "parameters": 419332
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "PAUST",
+   "backend": "xla",
+   "train_step_ms": 1.1229229999116797,
+   "forward_ms": 0.4749639999772626,
+   "scratch_memory_mb": 9.198532104492188,
+   "parameters": 419332
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "exact PAUST",
+   "backend": "xla",
+   "train_step_ms": 5.067534500312831,
+   "forward_ms": 1.0281045001647726,
+   "scratch_memory_mb": 197.27989959716797,
+   "parameters": 419332
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "GF-KAN",
+   "backend": "cuda",
+   "train_step_ms": 0.7853270001305646,
+   "forward_ms": 0.40803199999572826,
+   "scratch_memory_mb": 2.0027084350585938,
+   "parameters": 418992
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "GF-KAN",
+   "backend": "xla",
+   "train_step_ms": 0.779253999780849,
+   "forward_ms": 0.4006960000424442,
+   "scratch_memory_mb": 17.009063720703125,
+   "parameters": 418992
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "Fourier, linear shift",
+   "backend": "cuda",
+   "train_step_ms": 1.0567365000042628,
+   "forward_ms": 0.42882899992946477,
+   "scratch_memory_mb": 4.003929138183594,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "Fourier, linear shift",
+   "backend": "xla",
+   "train_step_ms": 1.1605474999214493,
+   "forward_ms": 0.4318719998082088,
+   "scratch_memory_mb": 19.505157470703125,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "FAUST",
+   "backend": "cuda",
+   "train_step_ms": 1.50870450011098,
+   "forward_ms": 0.5083460000605555,
+   "scratch_memory_mb": 49.513694763183594,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "FAUST",
+   "backend": "xla",
+   "train_step_ms": 1.750028500055123,
+   "forward_ms": 0.6177049999678275,
+   "scratch_memory_mb": 64.77053833007812,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "GR-KAN, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 0.754314499999964,
+   "forward_ms": 0.37136049991204345,
+   "scratch_memory_mb": 3.5149383544921875,
+   "parameters": 418912
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "PAUST, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 0.8611709999968298,
+   "forward_ms": 0.37528799998653994,
+   "scratch_memory_mb": 10.539390563964844,
+   "parameters": 419268
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "GR-KAN, Hermite",
+   "backend": "xla",
+   "train_step_ms": 0.671814000043014,
+   "forward_ms": 0.298627499887516,
+   "scratch_memory_mb": 11.349632263183594,
+   "parameters": 418912
+  },
+  {
+   "size": "probe",
+   "dtype": "float32",
+   "method": "exact Hermite",
+   "backend": "xla",
+   "train_step_ms": 1.3150420002148167,
+   "forward_ms": 0.5336905001058767,
+   "scratch_memory_mb": 36.634788513183594,
+   "parameters": 419268
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "MLP",
+   "backend": "xla",
+   "train_step_ms": 0.671269499889604,
+   "forward_ms": 0.25345300014123495,
+   "scratch_memory_mb": 9.001731872558594,
+   "parameters": 131712
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, PAU",
+   "backend": "cuda",
+   "train_step_ms": 0.840581999909773,
+   "forward_ms": 0.41113149995908316,
+   "scratch_memory_mb": 15.190696716308594,
+   "parameters": 131232
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, PAU",
+   "backend": "xla",
+   "train_step_ms": 2.109351000171955,
+   "forward_ms": 0.3727079999862326,
+   "scratch_memory_mb": 29.824508666992188,
+   "parameters": 131232
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "PAUST",
+   "backend": "cuda",
+   "train_step_ms": 1.0052585000721592,
+   "forward_ms": 0.47211249989231874,
+   "scratch_memory_mb": 25.879669189453125,
+   "parameters": 131872
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "PAUST",
+   "backend": "xla",
+   "train_step_ms": 3.2102679997478845,
+   "forward_ms": 0.44034949974047777,
+   "scratch_memory_mb": 57.39238739013672,
+   "parameters": 131872
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "exact PAUST",
+   "backend": "xla",
+   "train_step_ms": 14.514353500089783,
+   "forward_ms": 2.335457500294069,
+   "scratch_memory_mb": 867.330924987793,
+   "parameters": 131872
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "GF-KAN",
+   "backend": "cuda",
+   "train_step_ms": 0.8351300000413175,
+   "forward_ms": 0.38860150016262196,
+   "scratch_memory_mb": 15.190696716308594,
+   "parameters": 131248
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "GF-KAN",
+   "backend": "xla",
+   "train_step_ms": 1.5999929998997686,
+   "forward_ms": 0.3469339999355725,
+   "scratch_memory_mb": 61.878448486328125,
+   "parameters": 131248
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "Fourier, linear shift",
+   "backend": "cuda",
+   "train_step_ms": 1.115939000101207,
+   "forward_ms": 0.43818649987770186,
+   "scratch_memory_mb": 25.879669189453125,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "Fourier, linear shift",
+   "backend": "xla",
+   "train_step_ms": 2.615748999915013,
+   "forward_ms": 0.46893100011402566,
+   "scratch_memory_mb": 84.69656372070312,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "FAUST",
+   "backend": "cuda",
+   "train_step_ms": 1.9309310000608093,
+   "forward_ms": 0.645125999881202,
+   "scratch_memory_mb": 82.5149154663086,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "FAUST",
+   "backend": "xla",
+   "train_step_ms": 3.8880404999872553,
+   "forward_ms": 0.951290500097457,
+   "scratch_memory_mb": 159.96365356445312,
+   "parameters": 131888
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 1.0541700000885612,
+   "forward_ms": 0.3543445000104839,
+   "scratch_memory_mb": 11.816200256347656,
+   "parameters": 131168
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "PAUST, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 1.5573204998418078,
+   "forward_ms": 0.4489925001962547,
+   "scratch_memory_mb": 66.38168334960938,
+   "parameters": 131808
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, Hermite",
+   "backend": "xla",
+   "train_step_ms": 1.2238755000453239,
+   "forward_ms": 0.32776299985926016,
+   "scratch_memory_mb": 24.501731872558594,
+   "parameters": 131168
+  },
+  {
+   "size": "feedforward",
+   "dtype": "bfloat16",
+   "method": "exact Hermite",
+   "backend": "xla",
+   "train_step_ms": 2.177735999794095,
+   "forward_ms": 0.8103870000013558,
+   "scratch_memory_mb": 97.1426010131836,
+   "parameters": 131808
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "MLP",
+   "backend": "xla",
+   "train_step_ms": 0.5898805000015273,
+   "forward_ms": 0.24799400011943362,
+   "scratch_memory_mb": 2.0022201538085938,
+   "parameters": 419172
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, PAU",
+   "backend": "cuda",
+   "train_step_ms": 0.9467324998695403,
+   "forward_ms": 0.4064004999690951,
+   "scratch_memory_mb": 4.503196716308594,
+   "parameters": 418976
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, PAU",
+   "backend": "xla",
+   "train_step_ms": 2.9729119999046816,
+   "forward_ms": 0.4154240000389109,
+   "scratch_memory_mb": 2.1408920288085938,
+   "parameters": 418976
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "PAUST",
+   "backend": "cuda",
+   "train_step_ms": 1.1586720002014772,
+   "forward_ms": 0.5552194998017512,
+   "scratch_memory_mb": 6.005157470703125,
+   "parameters": 419332
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "PAUST",
+   "backend": "xla",
+   "train_step_ms": 2.6947080000354617,
+   "forward_ms": 0.5010805002712004,
+   "scratch_memory_mb": 6.78009033203125,
+   "parameters": 419332
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "exact PAUST",
+   "backend": "xla",
+   "train_step_ms": 6.230275999996593,
+   "forward_ms": 0.8717180000985536,
+   "scratch_memory_mb": 99.23278045654297,
+   "parameters": 419332
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "GF-KAN",
+   "backend": "cuda",
+   "train_step_ms": 0.8223014997383871,
+   "forward_ms": 0.3848660001040116,
+   "scratch_memory_mb": 4.503196716308594,
+   "parameters": 418992
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "GF-KAN",
+   "backend": "xla",
+   "train_step_ms": 2.93446299997413,
+   "forward_ms": 0.42385599999761325,
+   "scratch_memory_mb": 17.629180908203125,
+   "parameters": 418992
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "Fourier, linear shift",
+   "backend": "cuda",
+   "train_step_ms": 1.1191059998054698,
+   "forward_ms": 0.5405239999163314,
+   "scratch_memory_mb": 6.005157470703125,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "Fourier, linear shift",
+   "backend": "xla",
+   "train_step_ms": 3.333520500063969,
+   "forward_ms": 0.43841100000463484,
+   "scratch_memory_mb": 18.630645751953125,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "FAUST",
+   "backend": "cuda",
+   "train_step_ms": 1.2040110000270943,
+   "forward_ms": 0.5375994999212708,
+   "scratch_memory_mb": 45.605735778808594,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "FAUST",
+   "backend": "xla",
+   "train_step_ms": 3.8957710000886436,
+   "forward_ms": 0.548992499943779,
+   "scratch_memory_mb": 57.085235595703125,
+   "parameters": 419348
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 1.2981845002286718,
+   "forward_ms": 0.37823099978595565,
+   "scratch_memory_mb": 5.253700256347656,
+   "parameters": 418912
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "PAUST, Chebyshev",
+   "backend": "xla",
+   "train_step_ms": 2.077583999835042,
+   "forward_ms": 0.4550314999960392,
+   "scratch_memory_mb": 9.632415771484375,
+   "parameters": 419268
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "GR-KAN, Hermite",
+   "backend": "xla",
+   "train_step_ms": 1.3838864999797806,
+   "forward_ms": 0.31131150012697617,
+   "scratch_memory_mb": 7.501731872558594,
+   "parameters": 418912
+  },
+  {
+   "size": "probe",
+   "dtype": "bfloat16",
+   "method": "exact Hermite",
+   "backend": "xla",
+   "train_step_ms": 1.192996500094523,
+   "forward_ms": 0.5418675000328221,
+   "scratch_memory_mb": 28.611106872558594,
+   "parameters": 419268
+  }
+ ]
+}
